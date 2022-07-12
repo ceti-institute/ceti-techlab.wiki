@@ -36,6 +36,8 @@
 
 ### Audio Hardware
 
+* Rode microphones wired into Zoom Q2 cameras.
+
 ### Video Hardware
 
 #### Zoom Q2 cameras (video/audio)
@@ -66,4 +68,9 @@ For capturing the presenter laptop. Sits between the laptop and the projector an
 
 ## Managing Scenes
 
+* Use scene buttons or 1-5 keys to switch scenes.
+* Make sure audio levels look reasonable (not too low or high).
+
 ## Stopping the Stream
+
+* Press the `Stop Streaming` button.
