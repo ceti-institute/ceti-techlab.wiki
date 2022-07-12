@@ -3,15 +3,31 @@
 
 ## Youtube Setup
 
+* Login to CETI Youtube. Either a personal account with permission, creative@ceti.institute.
+* Schedule events ahead of time in YouTube interface.
+
 ## OBS Setup
 
 ### Streaming Setup
 
+* Verify that the Stream Key from YouTube is entered in OBS.
+  * Set `Settings -> Stream -> Service` to `YouTube - RTMPS`
+
 ### Local Recording
+
+* Set `Settings -> Output -> Recording -> Recording Format` to `mkv`
+  * MKV can be recovered if the screen crashes.
+  * Can be "remixed" to MP4 for editing.
+  * Can be uploaded after each stream or after each institute.
+
+ 
+
 
 # Initial Scene/Source Setup
 
 ## OBS Scenes/Source
+
+### Hotkeys
 
 ## Hardware Setup
 
@@ -19,10 +35,25 @@
 
 ### Video Hardware
 
+#### Elgato
+
 
 # Running the Stream
 
 ## Starting Streaming
+
+### Starting in YouTube
+
+* Visit the CETI "YouTube Studio" page. (https://youtube.studio.com)
+* Update the stream title.
+* Hit the `Go Live` button in the upper right corner.
+* YouTube will be waiting for OBS to start.
+* Verify the stream is running on another device.
+
+### Starting in OBS
+
+* Follow YouTube instructions above.
+* Press the `Start Streaming` button.
 
 ## Managing Scenes
 
