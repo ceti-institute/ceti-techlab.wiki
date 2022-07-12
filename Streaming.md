@@ -35,8 +35,11 @@
 
 ### Video Hardware
 
-#### Elgato
+* Zoom Q2 cameras (video/audio)
 
+#### Elgato HD60 S+ (HDMI capture)
+
+For capturing the presenter laptop. Sits between the laptop and the projector and shows up as an OBS source.
 
 # Running the Stream
 
