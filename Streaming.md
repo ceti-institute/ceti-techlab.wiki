@@ -27,6 +27,9 @@
 
 ## OBS Scenes/Source
 
+* `Scenes` are different shots/compositions made up multiple sources.
+* `Sources` are individual devices, images, text, etc.
+
 ### Hotkeys
 
 ## Hardware Setup
@@ -35,7 +38,10 @@
 
 ### Video Hardware
 
-* Zoom Q2 cameras (video/audio)
+#### Zoom Q2 cameras (video/audio)
+
+* Power on.
+* Enter `Webcam` mode.
 
 #### Elgato HD60 S+ (HDMI capture)
 
