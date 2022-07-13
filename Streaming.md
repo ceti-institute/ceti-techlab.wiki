@@ -36,6 +36,7 @@
 
 ### Audio Hardware
 <img width="560" alt="rode" src="https://user-images.githubusercontent.com/48568027/178642922-2dbe40a6-9210-45ae-8a85-7dc4d4a0ebf6.png">
+
 * Rode microphones wired into Zoom Q2 cameras.
 
 ### Video Hardware
