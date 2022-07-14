@@ -1,12 +1,15 @@
+This wiki describes how to set up and stream CETI events to YouTube using Open Broadcaster Software (OBS).
 
 # Initial Streaming Setup
 
 ## Youtube Setup
 
-* Login to CETI Youtube. Either a personal account with permission, creative@ceti.institute.
-* Schedule events ahead of time in YouTube interface.
+* Login to CETI Youtube. Use either a personal account with permission or creative@ceti.institute.
+* You can schedule events ahead of time in YouTube interface.
 
 ## OBS Setup
+
+You can find OBS help documentation [here](https://obsproject.com/wiki/OBS-Studio-Overview).
 
 ### Streaming Setup
 
@@ -32,12 +35,19 @@
 
 ### Hotkeys
 
+Switch between scenes by creating hotkeys at `Settings -> Hotkeys -> Scene`. 
+
 ## Hardware Setup
+A/V devices are stored in the cabinet by the lab entrance and in the closet. 
 
 ### Audio Hardware
 <img width="560" alt="rode" src="https://user-images.githubusercontent.com/48568027/178642922-2dbe40a6-9210-45ae-8a85-7dc4d4a0ebf6.png">
 
-* Rode microphones wired into Zoom Q2 cameras.
+* RØDE microphones connect Zoom Q2 cameras.
+  + Power on both devices.
+  + The unit with the visual display connects to the Zoom Q2 camera.
+  + The other unit is a lapel microphone.
+  + [Here is the user guide.](https://rode.com/en/user-guides/wireless-go-ii)
 
 ### Video Hardware
 
@@ -48,7 +58,14 @@
 
 #### Elgato HD60 S+ (HDMI capture)
 
-For capturing the presenter laptop. Sits between the laptop and the projector and shows up as an OBS source.
+![](el_gato.png)
+This device captures the presenter's laptop. It sits between their laptop, the streaming laptop, and the projector, and shows up as an OBS source.
+
+* Connect the presenter's laptop to `HDMI IN`.
+* Connect the streaming laptop to `USB OUT`.
+* Connect the projector to `HDMI OUT`.
+
+[Here is the Elgato user guide.](https://help.elgato.com/hc/en-us/articles/360032701052-Elgato-Game-Capture-HD60-Manual-and-User-s-Guide#link01)
 
 # Running the Stream
 
@@ -56,21 +73,24 @@ For capturing the presenter laptop. Sits between the laptop and the projector an
 
 ### Starting in YouTube
 
-* Visit the CETI "YouTube Studio" page. (https://youtube.studio.com)
+* Visit the CETI "YouTube Studio" page. (https://studio.youtube.com/)
 * Update the stream title.
 * Hit the `Go Live` button in the upper right corner.
 * YouTube will be waiting for OBS to start.
-* Verify the stream is running on another device.
+
 
 ### Starting in OBS
 
 * Follow YouTube instructions above.
 * Press the `Start Streaming` button.
+* Verify the stream is running on another device.
 
 ## Managing Scenes
 
-* Use scene buttons or 1-5 keys to switch scenes.
-* Make sure audio levels look reasonable (not too low or high).
+* Use scene buttons or hotkeys to switch scenes.
+* Make sure audio levels are mostly in the range highlighted in the red box below. 
+
+![](obs_audio.png)
 
 ## Stopping the Stream
 
