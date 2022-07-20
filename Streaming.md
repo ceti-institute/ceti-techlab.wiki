@@ -4,8 +4,9 @@ This wiki describes how to set up and stream CETI events to YouTube using Open B
 
 ## Youtube Setup
 
-* Login to CETI Youtube. Use either a personal account with permission or creative@ceti.institute.
+* Log in to CETI Youtube. Use either a personal account with permission or creative@ceti.institute.
 * You can schedule events ahead of time in YouTube interface.
+* [Here is the YouTube Studio help documentation.](https://support.google.com/youtube/topic/9257891?hl=en&ref_topic=9257610)
 
 ## OBS Setup
 
@@ -48,13 +49,14 @@ A/V devices are stored in the cabinet by the lab entrance and in the closet.
   + The unit with the visual display connects to the Zoom Q2 camera.
   + The other unit is a lapel microphone.
   + [Here is the user guide.](https://rode.com/en/user-guides/wireless-go-ii)
+  + Charge these devices at the end of the day. 
 
 ### Video Hardware
 
 #### Zoom Q2 cameras (video/audio)
-
+![](zoom_Q2.png)
 * Power on.
-* Enter `Webcam` mode.
+* Press record to enter `Webcam` mode.
 
 #### Elgato HD60 S+ (HDMI capture)
 
