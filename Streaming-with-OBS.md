@@ -1,4 +1,4 @@
-This page describes how to set up and stream CETI events to YouTube using Open Broadcaster Software (OBS). [Click here for StreamYard instructions](ceti-techlab/wiki/Streaming-with-StreamYard).
+This page describes how to set up and stream CETI events to YouTube using Open Broadcaster Software (OBS). [Click here for StreamYard instructions](/wiki/Streaming-with-StreamYard).
 
 # Initial Streaming Setup
 
