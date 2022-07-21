@@ -1,4 +1,4 @@
-This page describes how to set up and stream CETI events to YouTube using StreamYard. [Click here for OBS instructions](/ceti-wiki/Streaming-with-OBS.md).
+This page describes how to set up and stream CETI events to YouTube using StreamYard. [Click here for OBS instructions](/ceti-institute/ceti-techlab/wiki/Streaming-with-OBS).
 
 # Streaming in StreamYard
 
