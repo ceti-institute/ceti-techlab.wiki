@@ -1,4 +1,4 @@
-This page describes how to set up and stream CETI events to YouTube using Open Broadcaster Software (OBS) and StreamYard. [Click here to skip to the StreamYard section](#starting-in-streamyard).
+This page describes how to set up and stream CETI events to YouTube using Open Broadcaster Software (OBS). [Click here for StreamYard instructions](/ceti-wiki/Streaming-with-StreamYard).
 
 # Initial Streaming Setup
 
@@ -23,8 +23,6 @@ You can find OBS help documentation [here](https://obsproject.com/wiki/OBS-Studi
   * MKV can be recovered if the screen crashes.
   * Can be "remixed" to MP4 for editing.
   * Can be uploaded after each stream or after each institute.
-
- 
 
 
 # Initial Scene/Source Setup
@@ -58,7 +56,6 @@ A/V devices are stored in the cabinet by the lab entrance and in the closet.
 * Power on by pressing the Play button.
 * Press record to enter `Webcam` mode.
 
-
 ![](Q2_webcam_squares.jpg)
 
 To adjust the input levels of sight and sound, press the `SCENE` and `AUTOGAIN` buttons. 
@@ -85,7 +82,6 @@ This device captures the presenter's laptop. It sits between their laptop, the s
 * Hit the `Go Live` button in the upper right corner.
 * YouTube will be waiting for OBS to start.
 
-
 ### Starting in OBS
 
 * Follow YouTube instructions above.
@@ -103,25 +99,4 @@ This device captures the presenter's laptop. It sits between their laptop, the s
 
 * Press the `Stop Streaming` button.
 
-### Starting in StreamYard
 
-While OBS is a hub for physical sources, StreamYard is a hub for virtual sources, where speakers teleconference into an online stream. 
-
-CETI's StreamYard account settings have already been configured. The account is accessed using the creative@ceti.institute email.
-
-[Here is the StreamYard help site.](https://support.streamyard.com/hc/en-us)
-
-* For the scheduled event you are streaming, click `Enter Studio`.
-* Enter the display name `CETI`.
-* To share an access link with a presenter, click `Invite` and copy the link.
-* When ready to broadcast, click `Go live` in the upper-right corner.
-
-![](go_live.png)
-
-The audio and video sources should already be set up for the CETI account. Add and remove the appropriate sources to the stream.
-
-### Add/Remove Screen Elements
-
-* Add/remove screen crop: `Settings -> Layouts -> Crop solo layout`
-* Add/remove banners: right-hand side `Banners -> Show/Hide/Create a banner`
-* Add/remove logos/background: right-hand side `Brand`
