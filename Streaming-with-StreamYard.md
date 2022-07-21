@@ -22,6 +22,7 @@ Logging into StreamYard requires an access code that StreamYard sends to creativ
 5. Click the three dots to gather this info:
     * `Invite a guest` -> link for guest
     * `View of YouTube`-> link to YouTube stream
+
 ![](streamyard_dots.png)
 
 6. Share these links with the speaker + moderator.
