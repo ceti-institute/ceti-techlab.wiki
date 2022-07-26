@@ -100,4 +100,18 @@ This device captures the presenter's laptop. It sits between their laptop, the s
 
 * Press the `Stop Streaming` button.
 
+## Uploading the Footage
+
+Locate the completed video file by navigating to `Users\cetiadmin\Videos`.
+
+Give the video file a meaningful name and drop it in `visual comms - enchanted tech 22` > `Streamed Videos`. 
+
+# Troubleshooting
+
+## Sources not showing up
+
+If a source isn't presenting on screen, click `Deactivate` and `Activate`. 
+
+Verify that the cameras are plugged in, powered on, and in `Webcam Mode`.
+
 
