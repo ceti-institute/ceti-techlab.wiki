@@ -102,9 +102,9 @@ This device captures the presenter's laptop. It sits between their laptop, the s
 
 ## Uploading the Footage
 
-Locate the completed video file by navigating to `Users\cetiadmin\Videos`.
+Locate the completed video file by navigating to `Users\cetiadmin\Videos`. This location is the file explorer's `Quick access` dropdown as `Videos`.
 
-Give the video file a meaningful name and drop it in `visual comms - enchanted tech 22` > `Streamed Videos`. 
+Give the video file a meaningful name and drop it in `visual comms - enchanted tech 22  -> Streamed Videos`. This location is bookmarked in Edge.
 
 # Troubleshooting
 
@@ -113,5 +113,9 @@ Give the video file a meaningful name and drop it in `visual comms - enchanted t
 If a source isn't presenting on screen, click `Deactivate` and `Activate`. 
 
 Verify that the cameras are plugged in, powered on, and in `Webcam Mode`.
+
+## Presenter's wifi not working
+
+Have the presenter plug into the ethernet cable at the podium desk.
 
 
