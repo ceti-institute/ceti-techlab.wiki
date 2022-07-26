@@ -39,15 +39,15 @@ Switch between scenes by creating hotkeys at `Settings -> Hotkeys -> Scene`.
 ## Hardware Setup
 A/V devices are stored in the cabinet by the lab entrance and in the closet. 
 
-### Audio Hardware
+<!--- ### Audio Hardware
 <img width="560" alt="rode" src="https://user-images.githubusercontent.com/48568027/178642922-2dbe40a6-9210-45ae-8a85-7dc4d4a0ebf6.png">
 
 * RØDE microphones connect to Zoom Q2 cameras.
-  + Power on both devices.
+  + Power on both devices by pressing the Ø key on the edge of the device.
   + The unit with the visual display connects to the Zoom Q2 camera.
   + The other unit is a lapel microphone.
   + [Here is the user guide.](https://rode.com/en/user-guides/wireless-go-ii)
-  + Charge these devices at the end of the day. 
+  + Charge these devices at the end of the day. -->
 
 ### Video Hardware
 
@@ -85,6 +85,7 @@ This device captures the presenter's laptop. It sits between their laptop, the s
 ### Starting in OBS
 
 * Follow YouTube instructions above.
+* Select the `Intro` scene for the beginning of the stream.
 * Press the `Start Streaming` button.
 * Verify the stream is running on another device.
 
