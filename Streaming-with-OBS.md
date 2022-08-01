@@ -81,6 +81,7 @@ This device captures the presenter's laptop. It sits between their laptop, the s
 * Update the stream title.
 * Hit the `Go Live` button in the upper right corner.
 * YouTube will be waiting for OBS to start.
+* Share the link to the CETI Discord server.
 
 ### Starting in OBS
 
