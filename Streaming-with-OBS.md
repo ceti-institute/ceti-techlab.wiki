@@ -119,4 +119,8 @@ Verify that the cameras are plugged in, powered on, and in `Webcam Mode`.
 
 Have the presenter plug into the ethernet cable at the podium desk.
 
+## Presenter's image covering presentation text
+
+In the `Sources` pane, rearrange the order of sources using the up and down arrows. **Do not** toggle the source visibility with the eye icon. This will also remove audio from the stream.
+
 

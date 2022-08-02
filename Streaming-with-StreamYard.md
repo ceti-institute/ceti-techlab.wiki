@@ -25,7 +25,7 @@ Logging into StreamYard requires an access code that StreamYard sends to creativ
 
 ![](streamyard_dots.png)
 
-6. Share these links with the speaker + moderator.
+6. Add the backstage link to the shared spreadsheet. Post the YouTube link to Discord, when appropriate.
 >⚠️ DO NOT SHARE THE STREAMYARD LINK WITH THE PUBLIC. Share the YouTube link instead. 😉 Post to the CETI Discord server.
 
 ### Starting in StreamYard
